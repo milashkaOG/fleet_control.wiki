@@ -19,6 +19,8 @@
 ```text
 feature/* → develop
 
+```text
+
 ### maintenance
 
 Интеграционная ветка исправлений текущей production-версии.
