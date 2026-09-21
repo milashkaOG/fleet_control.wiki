@@ -26,3 +26,9 @@ Testing
 Ready for Release
   ↓
 Done
+
+Если в ходе Code Review требуются изменения:
+
+In Review → In Progress
+
+После доработки используется тот же Pull Request.
